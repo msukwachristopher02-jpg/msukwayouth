@@ -7,46 +7,73 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#0f172a;color:white}
-header{background:linear-gradient(135deg,#7c3aed,#db2777,#f97316);padding:70px 20px 60px;text-align:center}
+header{background:linear-gradient(135deg,#7c3aed,#db2777,#f97316);padding:60px 20px 50px;text-align:center}
 header span{background:rgba(255,255,255,.2);padding:8px 16px;border-radius:30px;font-size:13px;letter-spacing:2px}
-h1{font-size:48px;margin:18px 0 10px;line-height:1}
-header p{font-size:18px;opacity:.95;max-width:500px;margin:0 auto}
-.btn{display:inline-block;background:white;color:#7c3aed;padding:16px 30px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:25px;font-size:17px}
-.btn2{display:inline-block;border:2px solid white;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px;margin-left:10px}
-section{padding:30px 18px;max-width:600px;margin:0 auto}
-.card{background:white;color:#111;border-radius:20px;padding:24px;margin-bottom:18px}
-.card h2{font-size:22px;margin-bottom:8px}
+h1{font-size:46px;margin:18px 0 10px;line-height:1}
+header p{font-size:18px;opacity:.95}
+.btn{display:inline-block;background:white;color:#7c3aed;padding:15px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:22px}
+section{padding:22px 16px;max-width:600px;margin:0 auto}
+.card{background:white;color:#111;border-radius:20px;padding:22px;margin-bottom:16px}
+.card h2{font-size:21px;margin-bottom:8px}
 .card p{color:#555;line-height:1.6}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.mini{background:#f1f5f9;border-radius:16px;padding:18px;text-align:center}
-.mini div{font-size:30px}
-.mini b{display:block;margin:8px 0 4px}
-.mini span{color:#666;font-size:13px}
-.join{background:linear-gradient(135deg,#7c3aed,#db2777);border-radius:20px;padding:30px;text-align:center}
-.join h2{font-size:26px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini{background:#f1f5f9;border-radius:16px;padding:16px;text-align:center}
+.mini div{font-size:28px}.mini b{display:block;margin:6px 0 3px}.mini span{color:#666;font-size:12px}
+input,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;margin:6px 0;font-size:15px}
+button{background:#7c3aed;color:white;border:0;padding:13px 20px;border-radius:25px;font-weight:bold;font-size:15px;width:100%}
+.post{background:#f8fafc;border-radius:12px;padding:12px;margin-top:10px;color:#111}
+.post b{color:#7c3aed}
+.shop{display:flex;gap:12px;align-items:center;background:#f8fafc;border-radius:14px;padding:12px;margin-top:10px;color:#111}
+.shop img{width:60px;height:60px;object-fit:cover;border-radius:10px}
+.shop a{background:#25D366;color:white;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px;white-space:nowrap}
+.ai{margin-top:10px;background:#eef2ff;border-radius:12px;padding:12px;color:#111}
 footer{text-align:center;padding:20px;color:#94a3b8;font-size:13px}
 </style>
 </head>
 <body>
-<header>
-<span>✦ LILONGWE • MALAWI ✦</span>
-<h1>MSUKWA<br>YOUTH</h1>
-<p>Learn. Grow. Lead.<br>Together we rise.</p>
-<a class="btn" href="https://wa.me/265997954940?text=Hi%20Msukwa%20Youth!%20I%20want%20to%20join.">💬 Join on WhatsApp</a><br>
-<a class="btn2" href="#about">Learn More ↓</a>
-</header>
-<section id="about">
-<div class="card"><h2>👋 Welcome to Msukwa Youth</h2><p>A community for young people in Lilongwe to learn new skills, share ideas, support each other and build a better future — together.</p></div>
-<div class="grid">
-<div class="mini"><div>📚</div><b>Study Help</b><span>Notes, revision & exams</span></div>
-<div class="mini"><div>💻</div><b>Tech & Skills</b><span>Phones, computers & business</span></div>
-<div class="mini"><div>⚽</div><b>Sports & Fun</b><span>Football, games & events</span></div>
-<div class="mini"><div>🤝</div><b>Community</b><span>Clean-ups & helping others</span></div>
-</div>
-</section>
+<header><span>✦ LILONGWE • MALAWI ✦</span><h1>MSUKWA<br>YOUTH</h1><p>Learn. Grow. Lead.<br>Together we rise.</p><a class="btn" href="https://wa.me/265997954940?text=Hi%20Msukwa%20Youth!%20I%20want%20to%20join.">💬 Join on WhatsApp</a></header>
+
 <section>
-<div class="join"><h2>Ready to Join Us?</h2><p style="opacity:.9;margin-bottom:18px">Everyone is welcome. Tap below to chat with us now!</p><a class="btn" href="https://wa.me/265997954940?text=Hi%20Msukwa%20Youth!%20I%20want%20to%20join.">💬 Chat on WhatsApp</a><p style="margin-top:14px;font-size:14px;opacity:.9">📞 0997 954 940</p></div>
+<div class="card"><h2>👋 Welcome</h2><p>A community for young people in Lilongwe to learn skills, share ideas and build a better future.</p></div>
+<div class="grid">
+<div class="mini"><div>📚</div><b>Study Help</b><span>Notes & exams</span></div>
+<div class="mini"><div>💻</div><b>Tech & Skills</b><span>Phones & business</span></div>
+<div class="mini"><div>⚽</div><b>Sports & Fun</b><span>Football & events</span></div>
+<div class="mini"><div>🤝</div><b>Community</b><span>Helping others</span></div>
+</div>
+
+<div class="card"><h2>🤖 Ask Msukwa AI</h2><p>Ask about study, business, or joining!</p><input id="q" placeholder="e.g. How do I join?"><button onclick="askAI()">Ask AI</button><div id="aiAns" class="ai" style="display:none"></div></div>
+
+<div class="card"><h2>📝 Community Posts</h2><p>Post something for everyone to see!</p><input id="name" placeholder="Your name"><textarea id="msg" placeholder="Write your post..."></textarea><button onclick="postIt()">Post Now</button><div id="posts"></div></div>
+
+<div class="card"><h2>🛍️ Msukwa Shop</h2><p>Order on WhatsApp — we deliver in Lilongwe!</p>
+<div class="shop"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200"><div><b>Watch - K15,000</b><br><span style="color:#666;font-size:13px">Stylish youth watch</span></div><a href="https://wa.me/265997954940?text=I%20want%20to%20buy%20the%20Watch%20K15,000">Buy</a></div>
+<div class="shop"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=200"><div><b>Backpack - K20,000</b><br><span style="color:#666;font-size:13px">Strong school bag</span></div><a href="https://wa.me/265997954940?text=I%20want%20to%20buy%20the%20Backpack%20K20,000">Buy</a></div>
+<div class="shop"><img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=200"><div><b>Sunglasses - K8,000</b><br><span style="color:#666;font-size:13px">Cool shades</span></div><a href="https://wa.me/265997954940?text=I%20want%20to%20buy%20Sunglasses%20K8,000">Buy</a></div>
+</div>
+
+<div class="card" style="background:linear-gradient(135deg,#7c3aed,#db2777);color:white"><h2 style="color:white">Ready to Join?</h2><p style="color:white;opacity:.9">Tap below to chat with us now!</p><a class="btn" href="https://wa.me/265997954940?text=Hi%20Msukwa%20Youth!%20I%20want%20to%20join." style="display:block;text-align:center">💬 Chat on WhatsApp</a><p style="color:white;text-align:center;margin-top:12px">📞 0997 954 940</p></div>
 </section>
-<footer>© 2026 Msukwa Youth • Lilongwe, Malawi<br>Made with ❤️ by Christopher</footer>
+<footer>© 2026 Msukwa Youth • Lilongwe, Malawi</footer>
+
+<script>
+function askAI(){
+var q=document.getElementById('q').value.toLowerCase();
+var a=document.getElementById('aiAns');a.style.display='block';
+if(q.includes('join')) a.innerHTML='🤖 <b>To join:</b> Tap Join on WhatsApp and send "I want to join". We will add you!';
+else if(q.includes('study')||q.includes('exam')) a.innerHTML='🤖 <b>Study tip:</b> Study 25 mins, rest 5 mins. Do past papers every day!';
+else if(q.includes('business')||q.includes('money')) a.innerHTML='🤖 <b>Business idea:</b> Start small - sell airtime, snacks, or phone accessories in your area.';
+else if(q.includes('shop')||q.includes('buy')) a.innerHTML='🤖 <b>Shop:</b> Scroll to Msukwa Shop and tap Buy - it opens WhatsApp to order!';
+else a.innerHTML='🤖 <b>Hi!</b> I can help with joining, study, business and shop. Ask me e.g. "How do I join?"';
+}
+function postIt(){
+var n=document.getElementById('name').value||'Youth';
+var m=document.getElementById('msg').value;
+if(!m){alert('Write something first!');return;}
+var d=document.createElement('div');d.className='post';d.innerHTML='<b>'+n+'</b><br>'+m;
+document.getElementById('posts').prepend(d);
+document.getElementById('msg').value='';
+}
+</script>
 </body>
 </html>
