@@ -1,79 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Msukwa Youth | Learn. Grow. Lead.</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0f172a;color:white}
-header{background:linear-gradient(135deg,#7c3aed,#db2777,#f97316);padding:60px 20px 50px;text-align:center}
-header span{background:rgba(255,255,255,.2);padding:8px 16px;border-radius:30px;font-size:13px;letter-spacing:2px}
-h1{font-size:46px;margin:18px 0 10px;line-height:1}
-header p{font-size:18px;opacity:.95}
-.btn{display:inline-block;background:white;color:#7c3aed;padding:15px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:22px}
-section{padding:22px 16px;max-width:600px;margin:0 auto}
-.card{background:white;color:#111;border-radius:20px;padding:22px;margin-bottom:16px}
-.card h2{font-size:21px;margin-bottom:8px}
-.card p{color:#555;line-height:1.6}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mini{background:#f1f5f9;border-radius:16px;padding:16px;text-align:center}
-.mini div{font-size:28px}.mini b{display:block;margin:6px 0 3px}.mini span{color:#666;font-size:12px}
-input,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;margin:6px 0;font-size:15px}
-button{background:#7c3aed;color:white;border:0;padding:13px 20px;border-radius:25px;font-weight:bold;font-size:15px;width:100%}
-.post{background:#f8fafc;border-radius:12px;padding:12px;margin-top:10px;color:#111}
-.post b{color:#7c3aed}
-.shop{display:flex;gap:12px;align-items:center;background:#f8fafc;border-radius:14px;padding:12px;margin-top:10px;color:#111}
-.shop img{width:60px;height:60px;object-fit:cover;border-radius:10px}
-.shop a{background:#25D366;color:white;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px;white-space:nowrap}
-.ai{margin-top:10px;background:#eef2ff;border-radius:12px;padding:12px;color:#111}
-footer{text-align:center;padding:20px;color:#94a3b8;font-size:13px}
-</style>
-</head>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Msukwa Youth - Like Facebook</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#0f172a;color:#fff}
+.top{background:#7c3aed;padding:14px;text-align:center;font-weight:bold;font-size:20px;position:sticky;top:0;z-index:10}
+.top small{display:block;font-size:12px;opacity:.8}
+.tabs{display:flex;background:#1e293b;position:sticky;top:52px;z-index:10}.tabs button{flex:1;padding:13px;background:none;border:0;color:#aaa;font-weight:bold}.tabs button.on{color:#fff;border-bottom:3px solid #db2777}
+.page{display:none;padding:14px;max-width:600px;margin:auto}.page.on{display:block}
+.card{background:#fff;color:#111;border-radius:16px;padding:16px;margin-bottom:14px}.card h3{margin-bottom:6px}.card p{color:#555;line-height:1.5;font-size:15px}
+input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;margin:6px 0;font-size:15px}
+.btn{background:#7c3aed;color:#fff;border:0;padding:12px;border-radius:25px;font-weight:bold;width:100%}
+.btnG{background:#25D366}.ad{background:linear-gradient(135deg,#f97316,#db2777);color:#fff;border-radius:16px;padding:16px;margin-bottom:14px;text-align:center}.ad b{font-size:18px}
+.post{background:#f8fafc;border-radius:12px;padding:12px;margin-top:10px;color:#111}.post b{color:#7c3aed}.like{color:#db2777;font-weight:bold;border:0;background:none;padding:6px 0}
+.chatbox{background:#f1f5f9;border-radius:12px;padding:10px;height:220px;overflow:auto;margin:8px 0;color:#111}
+.msg{background:#fff;padding:8px 10px;border-radius:12px;margin:5px 0;font-size:14px}
+.shop{display:flex;gap:10px;background:#f8fafc;border-radius:12px;padding:10px;margin-top:10px;color:#111;align-items:center}.shop img{width:60px;height:60px;border-radius:10px;object-fit:cover}.shop a{background:#25D366;color:#fff;padding:8px 12px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px}
+footer{text-align:center;padding:15px;color:#94a3b8;font-size:12px}</style></head>
 <body>
-<header><span>✦ LILONGWE • MALAWI ✦</span><h1>MSUKWA<br>YOUTH</h1><p>Learn. Grow. Lead.<br>Together we rise.</p><a class="btn" href="https://wa.me/265997954940?text=Hi%20Msukwa%20Youth!%20I%20want%20to%20join.">💬 Join on WhatsApp</a></header>
+<div class="top">MSUKWA YOUTH<small>Learn • Grow • Lead • Lilongwe</small></div>
+<div class="tabs"><button class="on" onclick="show('home',this)">🏠 Home</button><button onclick="show('feed',this)">📝 Feed</button><button onclick="show('chat',this)">💬 Chat</button><button onclick="show('shop',this)">🛍️ Shop</button><button onclick="show('biz',this)">💼 Business</button></div>
 
-<section>
-<div class="card"><h2>👋 Welcome</h2><p>A community for young people in Lilongwe to learn skills, share ideas and build a better future.</p></div>
-<div class="grid">
-<div class="mini"><div>📚</div><b>Study Help</b><span>Notes & exams</span></div>
-<div class="mini"><div>💻</div><b>Tech & Skills</b><span>Phones & business</span></div>
-<div class="mini"><div>⚽</div><b>Sports & Fun</b><span>Football & events</span></div>
-<div class="mini"><div>🤝</div><b>Community</b><span>Helping others</span></div>
+<div id="home" class="page on">
+<div class="ad">🔥 ADVERT: <b>Msukwa Shop Sale!</b><br>Backpacks K20,000 only this week!<br><a href="https://wa.me/265997954940" style="color:#fff;font-weight:bold">Order on WhatsApp →</a></div>
+<div class="card"><h3>👋 Welcome <span id="myName">Friend</span>!</h3><p>Enter your name to join inside:</p><input id="loginName" placeholder="Your name"><button class="btn" onclick="login()">Enter Msukwa Youth →</button></div>
+<div class="card"><h3>🤖 Ask Msukwa AI</h3><input id="q" placeholder="How do I join?"><button class="btn" onclick="askAI()">Ask AI</button><p id="aiAns" style="margin-top:8px"></p></div>
+<div class="card"><h3>💬 Join WhatsApp Group</h3><p>Chat with everyone on WhatsApp too.</p><a href="https://wa.me/265997954940?text=Hi!%20Add%20me%20to%20Msukwa%20Youth%20group"><button class="btn btnG">💬 Open WhatsApp</button></a></div>
 </div>
 
-<div class="card"><h2>🤖 Ask Msukwa AI</h2><p>Ask about study, business, or joining!</p><input id="q" placeholder="e.g. How do I join?"><button onclick="askAI()">Ask AI</button><div id="aiAns" class="ai" style="display:none"></div></div>
-
-<div class="card"><h2>📝 Community Posts</h2><p>Post something for everyone to see!</p><input id="name" placeholder="Your name"><textarea id="msg" placeholder="Write your post..."></textarea><button onclick="postIt()">Post Now</button><div id="posts"></div></div>
-
-<div class="card"><h2>🛍️ Msukwa Shop</h2><p>Order on WhatsApp — we deliver in Lilongwe!</p>
-<div class="shop"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200"><div><b>Watch - K15,000</b><br><span style="color:#666;font-size:13px">Stylish youth watch</span></div><a href="https://wa.me/265997954940?text=I%20want%20to%20buy%20the%20Watch%20K15,000">Buy</a></div>
-<div class="shop"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=200"><div><b>Backpack - K20,000</b><br><span style="color:#666;font-size:13px">Strong school bag</span></div><a href="https://wa.me/265997954940?text=I%20want%20to%20buy%20the%20Backpack%20K20,000">Buy</a></div>
-<div class="shop"><img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=200"><div><b>Sunglasses - K8,000</b><br><span style="color:#666;font-size:13px">Cool shades</span></div><a href="https://wa.me/265997954940?text=I%20want%20to%20buy%20Sunglasses%20K8,000">Buy</a></div>
+<div id="feed" class="page">
+<div class="card"><h3>📝 Create Post</h3><textarea id="pText" placeholder="What's on your mind?"></textarea><button class="btn" onclick="addPost()">Post to Feed</button><div id="feedList"></div></div>
 </div>
 
-<div class="card" style="background:linear-gradient(135deg,#7c3aed,#db2777);color:white"><h2 style="color:white">Ready to Join?</h2><p style="color:white;opacity:.9">Tap below to chat with us now!</p><a class="btn" href="https://wa.me/265997954940?text=Hi%20Msukwa%20Youth!%20I%20want%20to%20join." style="display:block;text-align:center">💬 Chat on WhatsApp</a><p style="color:white;text-align:center;margin-top:12px">📞 0997 954 940</p></div>
-</section>
-<footer>© 2026 Msukwa Youth • Lilongwe, Malawi</footer>
+<div id="chat" class="page">
+<div class="card"><h3>💬 Msukwa Chat Room</h3><p>Chat inside the website!</p><div class="chatbox" id="chatBox"><div class="msg"><b>Admin:</b> Welcome to Msukwa Chat! 👋</div></div><input id="chatIn" placeholder="Type message..."><button class="btn" onclick="sendChat()">Send</button></div>
+</div>
 
+<div id="shop" class="page">
+<div class="card"><h3>🛍️ Msukwa Shop</h3>
+<div class="shop"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200"><div><b>Watch K15,000</b><br><span style="font-size:13px;color:#666">Stylish watch</span></div><a href="https://wa.me/265997954940?text=I%20want%20Watch%20K15,000">Buy</a></div>
+<div class="shop"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=200"><div><b>Backpack K20,000</b><br><span style="font-size:13px;color:#666">School bag</span></div><a href="https://wa.me/265997954940?text=I%20want%20Backpack%20K20,000">Buy</a></div>
+</div></div>
+
+<div id="biz" class="page">
+<div class="card"><h3>💼 Advertise Your Business</h3><p>Fill this — it will send to Christopher on WhatsApp to approve & post.</p><input id="bizName" placeholder="Business name"><input id="bizWhat" placeholder="What do you sell? e.g. Clothes"><input id="bizPrice" placeholder="Price / Location"><button class="btn btnG" onclick="sendBiz()">📤 Send Business to Admin</button></div>
+<div class="card"><h3>📢 Featured Businesses</h3><p><b>1. Msukwa Shop</b> - Watches, Bags - 0997 954 940<br><b>2. Your business here?</b> - Send above!</p></div>
+</div>
+<footer>© 2026 Msukwa Youth • 0997 954 940</footer>
 <script>
-function askAI(){
-var q=document.getElementById('q').value.toLowerCase();
-var a=document.getElementById('aiAns');a.style.display='block';
-if(q.includes('join')) a.innerHTML='🤖 <b>To join:</b> Tap Join on WhatsApp and send "I want to join". We will add you!';
-else if(q.includes('study')||q.includes('exam')) a.innerHTML='🤖 <b>Study tip:</b> Study 25 mins, rest 5 mins. Do past papers every day!';
-else if(q.includes('business')||q.includes('money')) a.innerHTML='🤖 <b>Business idea:</b> Start small - sell airtime, snacks, or phone accessories in your area.';
-else if(q.includes('shop')||q.includes('buy')) a.innerHTML='🤖 <b>Shop:</b> Scroll to Msukwa Shop and tap Buy - it opens WhatsApp to order!';
-else a.innerHTML='🤖 <b>Hi!</b> I can help with joining, study, business and shop. Ask me e.g. "How do I join?"';
-}
-function postIt(){
-var n=document.getElementById('name').value||'Youth';
-var m=document.getElementById('msg').value;
-if(!m){alert('Write something first!');return;}
-var d=document.createElement('div');d.className='post';d.innerHTML='<b>'+n+'</b><br>'+m;
-document.getElementById('posts').prepend(d);
-document.getElementById('msg').value='';
-}
-</script>
-</body>
-</html>
+let me='Friend';
+function show(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById(id).classList.add('on');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');}
+function login(){me=document.getElementById('loginName').value||'Friend';document.getElementById('myName').innerText=me;alert('Welcome '+me+'! Now go to Feed & Chat!');}
+function askAI(){let q=document.getElementById('q').value.toLowerCase();let a=document.getElementById('aiAns');if(q.includes('join'))a.innerText='🤖 Tap WhatsApp button and send "I want to join"';else if(q.includes('business'))a.innerText='🤖 Go to Business tab and send your business to admin!';else a.innerText='🤖 I can help with join, business, study and shop. Ask again!';}
+function addPost(){let t=document.getElementById('pText').value;if(!t)return alert('Write something');let d=document.createElement('div');d.className='post';d.innerHTML='<b>'+me+'</b><br>'+t+'<br><button class="like" onclick="this.innerText=\'❤️ Liked (1)\'">❤️ Like</button> • <button class="like" onclick="alert(\'Comment coming - use Chat for now!\')">💬 Comment</button>';document.getElementById('feedList').prepend(d);document.getElementById('pText').value='';}
+function sendChat(){let t=document.getElementById('chatIn').value;if(!t)return;let d=document.createElement('div');d.className='msg';d.innerHTML='<b>'+me+':</b> '+t;document.getElementById('chatBox').appendChild(d);document.getElementById('chatIn').value='';}
+function sendBiz(){let n=document.getElementById('bizName').value,w=document.getElementById('bizWhat').value,p=document.getElementById('bizPrice').value;window.open('https://wa.me/265997954940?text='+encodeURIComponent('NEW BUSINESS ADVERT:%0AName: '+n+'%0ASells: '+w+'%0APrice/Location: '+p));}
+</script></body></html>
